@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulaire CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <form>
+      <fieldset>
+        <legend>A propos des CSS :</legend>
+
+        <label>Savez-vous ce que veut dire CSS ? :</label>
+        <div class="radio-group">
+          <label
+            ><input type="radio" name="css" value="oui" checked /> oui</label
+          >
+          <label><input type="radio" name="css" value="non" /> non</label>
+        </div>
+
+        <label for="usage">Si oui, les utilisez-vous plutôt :</label>
+        <select id="usage">
+          <option value="toujours">toujours</option>
+          <option value="parfois">parfois</option>
+          <option value="jamais">jamais</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Vos coordonnées :</legend>
+
+        <label for="email">Votre email :</label>
+        <input type="email" id="email" placeholder="email" />
+
+        <label for="commentaires">Vos commentaires :</label>
+        <textarea id="commentaires" cols="30" rows="4"></textarea>
+      </fieldset>
+
+      <button type="submit">Envoyer</button>
+      <button type="reset">Annuler</button>
+    </form>
+  </body>
+</html>

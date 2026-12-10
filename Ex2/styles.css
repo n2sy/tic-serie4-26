@@ -1,0 +1,50 @@
+body {
+  display: flex;
+
+  align-items: center;
+  gap: 10px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.figure {
+  width: 400px;
+  height: 300px;
+  box-sizing: border-box;
+}
+
+/* Figure 1 : les 4 carrés */
+.fig1 {
+  background: #62374e;
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 50px 50px;
+  justify-content: space-between;
+  align-content: space-between;
+}
+
+.carre {
+  width: 50px;
+  height: 50px;
+  background: #fdc57b;
+}
+
+/* Figure 2 : le cercle en 3 quarts */
+.fig2 {
+  background: #e3516e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cercle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #fade8b 0 90deg,
+    transparent 90deg 180deg,
+    #f7f3d7 180deg 270deg,
+    #51b5a9 270deg 360deg
+  );
+}

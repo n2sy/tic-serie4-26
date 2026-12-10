@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+form {
+  display: inline;
+}
+
+fieldset {
+  border: 1px solid #df6b6b;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+legend {
+  color: #df3f3f;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.radio-group label {
+  display: inline-block;
+  margin-right: 40px;
+}
+
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box;
+  background-color: #fff3f3;
+  border: 1px solid #f5c6cb;
+}
+
+button {
+  width: 110px;
+  padding: 6px;
+  margin-right: 10px;
+  background-color: #fff3f3;
+  border: 1px solid #f5c6cb;
+  border-radius: 5px;
+  cursor: pointer;
+}
