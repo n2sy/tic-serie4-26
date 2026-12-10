@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      img {
+        width: 100px;
+        height: 100px;
+      }
+
+      button {
+        width: 200px;
+        height: 100px;
+        background-color: pink;
+        color: blue;
+        transition:
+          background-color 4s ease-in,
+          color 4s ease-out;
+      }
+
+      button:hover {
+        background-color: black;
+        color: white;
+      }
+
+      @keyframes rebond {
+        to {
+          transform: translateY(-25px);
+        }
+      }
+
+      div:has(button:hover) img {
+        animation: rebond 0.5s infinite alternate ease-in;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <button>Click me</button>
+      <br />
+      <br />
+      <br />
+      <img
+        src="https://img.magnific.com/vecteurs-premium/logo-icone-simple-sport-jeux-ballon-football_174343-2903.jpg"
+        alt=""
+      />
+    </div>
+  </body>
+</html>

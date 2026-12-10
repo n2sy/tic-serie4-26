@@ -1,50 +1,65 @@
 body {
+  margin: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.navbar {
   display: flex;
-
-  align-items: center;
-  gap: 10px;
-  min-height: 100vh;
-  margin: 0;
+  background-color: #808080;
 }
 
-.figure {
-  width: 400px;
-  height: 300px;
-  box-sizing: border-box;
+.navbar > li {
+  position: relative;
+  border-right: 1px solid #a0a0a0;
 }
 
-/* Figure 1 : les 4 carrés */
-.fig1 {
-  background: #62374e;
-  padding: 50px;
-  display: grid;
-  grid-template-columns: 50px 50px;
-  justify-content: space-between;
-  align-content: space-between;
+.navbar > li.login {
+  margin-left: auto;
+  border-right: none;
 }
 
-.carre {
-  width: 50px;
-  height: 50px;
-  background: #fdc57b;
+.navbar a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
 }
 
-/* Figure 2 : le cercle en 3 quarts */
-.fig2 {
-  background: #e3516e;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.navbar a.active {
+  background-color: #42c5b0;
 }
 
-.cercle {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  background: conic-gradient(
-    #fade8b 0 90deg,
-    transparent 90deg 180deg,
-    #f7f3d7 180deg 270deg,
-    #51b5a9 270deg 360deg
-  );
+/* Sous-menu */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 30px;
+  min-width: 180px;
+  background-color: #f9f9f9;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.navbar li:hover .dropdown {
+  display: block;
+}
+
+.dropdown a {
+  color: black;
+  padding: 12px 16px;
+}
+
+.dropdown a:hover {
+  background-color: #111;
+  color: white;
+}
+
+.tica {
+  width: 150px;
+  height: 150px;
+  box-shadow: 20px 10px 50px red;
 }
